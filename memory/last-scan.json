@@ -1,0 +1,632 @@
+{
+  "generated_at": "2026-12-03T09:17:08-05:00",
+  "dates": {
+    "recent_start": "2026-12-01",
+    "recent_end": "2026-12-02",
+    "prior_start": "2026-11-24",
+    "prior_end": "2026-11-30"
+  },
+  "google_scanned_count": 117,
+  "meta_scanned_count": 0,
+  "google_error": null,
+  "meta_error": "HTTPError: HTTP Error 401: Unauthorized",
+  "google": [
+    {
+      "cid": "8811760746",
+      "name": "618",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 56.97,
+      "prior_cost": 216.48,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | 618 | Search | EVG* (`23687296286`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `CALL_EXTENSION_DISAPPROVED, UNKNOWN`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "3442012546",
+      "name": "Auto Image- East",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 3369.89,
+      "prior_cost": 12966.81,
+      "issues": {
+        "account": [],
+        "delivery": [
+          "Enabled campaign *AS | AIS | PMax | BFCM | All Locations* (`24523528755`) stopped delivering: 0 impr / $0 in last 2d after $1,575.68 (8,755 impr) in prior 7d"
+        ],
+        "campaigns": [
+          "Campaign *MT | Detailing | Search |  Sea Girt 2603* (`23692674629`): primary=`NOT_ELIGIBLE`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED`",
+          "Campaign *AS | AIS | PMax | RS | Egg Harbor* (`24426571568`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`",
+          "Campaign *AS | AIS | PMax | BFCM | All Locations* (`24523528755`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`"
+        ],
+        "ad_groups": [
+          "Ad Group *Ad group 1* in _MT | Detailing | Search |  Sea Girt 2603_: `NOT_ELIGIBLE` (`HAS_ADS_DISAPPROVED`)"
+        ],
+        "ads": [
+          "*DISAPPROVED* Ad `802146357588` in _MT | Detailing | Search |  Sea Girt 2603 / Ad group 1_ \u2014 policy topics: `DESTINATION_NOT_WORKING`"
+        ]
+      }
+    },
+    {
+      "cid": "2837637005",
+      "name": "Eat Clean Bro",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 2132.47,
+      "prior_cost": 6836.91,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *ET_Nonbrand  Trial 707* (`20660985094`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED, AD_GROUPS_PAUSED, AD_GROUP_ADS_PAUSED`",
+          "Campaign *AS | ECB | Google | DGen | Video View* (`23522521332`): primary=`NOT_ELIGIBLE`, serving=`SERVING` \u2014 reasons: `AD_GROUPS_PAUSED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "5906213248",
+      "name": "Higgins Hauling & Construction",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 41.05,
+      "prior_cost": 150.56,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | HHC | PMax | EVG* (`23547572082`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BIDDING_STRATEGY_LEARNING, CALL_EXTENSION_DISAPPROVED`",
+          "Campaign *AS | HHC | Search | EVG* (`23607985658`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BIDDING_STRATEGY_LEARNING, CALL_EXTENSION_DISAPPROVED, UNKNOWN`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "6650239393",
+      "name": "Jenkinson's Boardwalk",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 258.32,
+      "prior_cost": 728.58,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *Google: Remarketing | EVG* (`622908846`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *Summer 2026 | Brand* (`21438310446`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *Summer 2026 | General* (`23973287970`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *Summer 2026 | Youtube | EVG* (`23978250689`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *PMax | Summer 2026* (`24040337402`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *AS | JBW | PMax | Local Summer* (`24259154369`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED, MISSING_CALL_EXTENSION`",
+          "Campaign *AS | JBW | Google | PMax | Open All Year* (`24463837889`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ASSET_GROUPS_DISAPPROVED, HAS_ASSET_GROUPS_LIMITED_BY_POLICY`",
+          "Campaign *AS | JBW | Google | PMax | Holiday Sale | Pre-CM* (`24542859089`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "1567824282",
+      "name": "OI Tape",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [
+          "No APPROVED billing setup found (statuses: `PENDING`)"
+        ],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "4034708842",
+      "name": "Radiator Grille Store",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 326.23,
+      "prior_cost": 1290.27,
+      "issues": {
+        "account": [],
+        "delivery": [
+          "Enabled campaign *AS | RGS | PMax | Promos* (`24001202128`) stopped delivering: 0 impr / $0 in last 2d after $292.87 (830 impr) in prior 7d"
+        ],
+        "campaigns": [
+          "Campaign *AS | RGS | PMax | Promos* (`24001202128`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "5526102045",
+      "name": "Rocco Steakhouse",
+      "in_roster": true,
+      "status": "ENABLED",
+      "recent_cost": 161.27,
+      "prior_cost": 514.19,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | RSH | PMax | Madison* (`24265785733`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY, UNKNOWN`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "8375949496",
+      "name": "Advantage Ramps",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 198.87,
+      "prior_cost": 550.55,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Lead Gen | PMax* (`22702854690`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "1079528188",
+      "name": "Back 9 Golf",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *Indoor Golf Simulator* (`23093491655`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `CALL_EXTENSION_DISAPPROVED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "2861186188",
+      "name": "Berman & Russo",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 143.05,
+      "prior_cost": 396.78,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | BRM | PMax | Work Comp* (`23713917083`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "7870986315",
+      "name": "Central Jersey Garage Door LLC",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS Leads* (`12684750221`): primary=`NOT_ELIGIBLE`, serving=`SERVING` \u2014 reasons: `AD_GROUPS_PAUSED, KEYWORDS_PAUSED, AD_GROUP_ADS_PAUSED, HAS_ADS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "4105581376",
+      "name": "Clear Tides Capital",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 138.67,
+      "prior_cost": 398.65,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Lead Gen* (`24189598223`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED, UNKNOWN`",
+          "Campaign *AS | Lead Gen | PMax* (`24189633833`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [
+          "Ad Group *Credit Repair* in _AS | Lead Gen_: `NOT_ELIGIBLE` (`HAS_ADS_DISAPPROVED`)"
+        ],
+        "ads": [
+          "*DISAPPROVED* Ad `822629988170` in _AS | Lead Gen / Credit Repair_ \u2014 policy topics: `CREDIT_REPAIR_SERVICES`"
+        ]
+      }
+    },
+    {
+      "cid": "1698517305",
+      "name": "Craig Weinstock CPA",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 26.13,
+      "prior_cost": 107.84,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Evergreen | Main Services* (`22048395256`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ADS_DISAPPROVED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "1625230425",
+      "name": "CSAV Systems",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 72.25,
+      "prior_cost": 552.11,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *CSAV Search - Corporate AV [SMK]* (`9738521220`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED, UNKNOWN`",
+          "Campaign *CSAV Search - Corporate AV [SMK] Search - Max Clicks* (`23423140209`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED, HAS_ADS_DISAPPROVED`"
+        ],
+        "ad_groups": [
+          "Ad Group *Conference Rooms* in _CSAV Search - Corporate AV [SMK]_: `LIMITED` (`HAS_ADS_DISAPPROVED`)",
+          "Ad Group *Video Conferencing* in _CSAV Search - Corporate AV [SMK]_: `LIMITED` (`HAS_ADS_DISAPPROVED`)",
+          "Ad Group *Conference Rooms* in _CSAV Search - Corporate AV [SMK] Search - Max Clicks_: `NOT_ELIGIBLE` (`CAMPAIGN_ENDED, HAS_ADS_DISAPPROVED`)",
+          "Ad Group *Video Conferencing* in _CSAV Search - Corporate AV [SMK] Search - Max Clicks_: `NOT_ELIGIBLE` (`CAMPAIGN_ENDED, HAS_ADS_DISAPPROVED`)"
+        ],
+        "ads": [
+          "*DISAPPROVED* Ad `428302123622` in _CSAV Search - Corporate AV [SMK] Search - Max Clicks / Conference Rooms_ \u2014 policy topics: `DESTINATION_NOT_WORKING`",
+          "*DISAPPROVED* Ad `467963395801` in _CSAV Search - Corporate AV [SMK] Search - Max Clicks / Video Conferencing_ \u2014 policy topics: `DESTINATION_NOT_WORKING`",
+          "*DISAPPROVED* Ad `695352404809` in _CSAV Search - Corporate AV [SMK] Search - Max Clicks / Video Conferencing_ \u2014 policy topics: `DESTINATION_NOT_WORKING, CAPITALIZATION`"
+        ]
+      }
+    },
+    {
+      "cid": "9725929582",
+      "name": "Decant",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 110.04,
+      "prior_cost": 282.53,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [
+          "Ad Group *Smart Campaign Managed AdGroup* in _Fine Dining in Medford_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)"
+        ],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `808693108729` in _Fine Dining in Medford / Smart Campaign Managed AdGroup_ \u2014 policy topics: `ALCOHOL_INFORMATION`"
+        ]
+      }
+    },
+    {
+      "cid": "4973002366",
+      "name": "Dreamhouse Mortgage",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | PMAX | EVG #3* (`24021612697`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "5934927962",
+      "name": "DripCurrent IV Hydration",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 138.51,
+      "prior_cost": 478.89,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Core Services | PMax* (`23733849787`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [
+          "Ad Group *Wellness* in _AS | Main Services_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)"
+        ],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `804174130472` in _AS | Main Services / Wellness_ \u2014 policy topics: `PRESCRIPTION_DRUG_SALE`"
+        ]
+      }
+    },
+    {
+      "cid": "9630385470",
+      "name": "Embrace Psychiatric Wellness Center",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 82.31,
+      "prior_cost": 278.77,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Brand Protection* (`24198417269`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_LIMITED_BY_POLICY`",
+          "Campaign *AS | Lead Gen* (`24203425189`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ADS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [
+          "Ad Group *Brand Protection* in _AS | Brand Protection_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)",
+          "Ad Group *Medication Management* in _AS | Lead Gen_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)",
+          "Ad Group *Psychiatrist Near Me* in _AS | Lead Gen_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)"
+        ],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `822973538852` in _AS | Lead Gen / Medication Management_ \u2014 policy topics: `PRESCRIPTION_DRUG_SALE, RESTRICTED_DRUG_TERMS`",
+          "*APPROVED_LIMITED* Ad `822973822550` in _AS | Lead Gen / Psychiatrist Near Me_ \u2014 policy topics: `PRESCRIPTION_DRUG_SALE, RESTRICTED_DRUG_TERMS`",
+          "*APPROVED_LIMITED* Ad `822973960925` in _AS | Brand Protection / Brand Protection_ \u2014 policy topics: `PRESCRIPTION_DRUG_SALE, RESTRICTED_DRUG_TERMS`"
+        ]
+      }
+    },
+    {
+      "cid": "3891784162",
+      "name": "Get Amped",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [
+          "No APPROVED billing setup found (statuses: `PENDING`)"
+        ],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "8188998663",
+      "name": "Joe Starkey",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 315.46,
+      "prior_cost": 1542.89,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *Tree Guys Tree Service Oct 2023 Tree Guys Service October/exp maxconv* (`21365826884`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "7784742160",
+      "name": "Love Prevails",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [
+          "No APPROVED billing setup found (statuses: `PENDING`)"
+        ],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | LP | Google | Demand Gen | Core Services* (`24455997995`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_LIMITED_BY_POLICY, HAS_ADS_DISAPPROVED`"
+        ],
+        "ad_groups": [],
+        "ads": [
+          "*DISAPPROVED* Ad `831275934466` in _AS | LP | Google | Demand Gen | Core Services / People Seeking Sober Support | Sober Companion_ \u2014 policy topics: `HEALTH_IN_PERSONALIZED_ADS, ADDICTION_SERVICES`"
+        ]
+      }
+    },
+    {
+      "cid": "5289315619",
+      "name": "Mom O'Clock",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 66.97,
+      "prior_cost": 220.53,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | DGen | EVG* (`24309683888`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ADS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [
+          "Ad Group *AS | DGen | EVG | V1* in _AS | DGen | EVG_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)"
+        ],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `826609234045` in _AS | DGen | EVG / AS | DGen | EVG | V1_ \u2014 policy topics: `CAPITALIZATION`"
+        ]
+      }
+    },
+    {
+      "cid": "7056853183",
+      "name": "NITIC",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 3532.94,
+      "prior_cost": 10271.17,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *Call Only Campaign* (`11507404980`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED, UNKNOWN`",
+          "Campaign *Truck Insurance* (`14490384176`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED`"
+        ],
+        "ad_groups": [
+          "Ad Group *Bobtail ad Group* in _Call Only Campaign_: `NOT_ELIGIBLE` (`HAS_ADS_DISAPPROVED`)",
+          "Ad Group *Truck Insurance* in _Truck Insurance_: `LIMITED` (`HAS_ADS_DISAPPROVED`)"
+        ],
+        "ads": [
+          "*DISAPPROVED* Ad `476263699677` in _Call Only Campaign / Bobtail ad Group_ \u2014 policy topics: `CALL_ONLY_ADS_INACCURATE_BUSINESS_NAME`",
+          "*DISAPPROVED* Ad `476263699800` in _Call Only Campaign / Bobtail ad Group_ \u2014 policy topics: `CALL_ONLY_ADS_INACCURATE_BUSINESS_NAME`",
+          "*DISAPPROVED* Ad `542782437489` in _Truck Insurance / Truck Insurance_ \u2014 policy topics: `CALL_ONLY_ADS_INACCURATE_BUSINESS_NAME`"
+        ]
+      }
+    },
+    {
+      "cid": "2739592523",
+      "name": "NJ Sports Spine & Wellness",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 1493.89,
+      "prior_cost": 4776.86,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | RSA | Services* (`22113809432`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ADS_DISAPPROVED, UNKNOWN`",
+          "Campaign *AS | PMax | Services* (`22694920711`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "4461203754",
+      "name": "Precision Coatings Unlimited | Tampa",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | PCU | Google | PMax | Tampa* (`23202207308`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_DISAPPROVED`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "7411063778",
+      "name": "S Mendez Construction",
+      "in_roster": false,
+      "status": "SUSPENDED",
+      "issues": {
+        "account": [
+          "Account status is `SUSPENDED`"
+        ],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "8591819211",
+      "name": "Station Athletics | Ledgewood",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 0.0,
+      "prior_cost": 0.0,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | SAC | PMax | EVG | Ledgewood* (`23528106422`): primary=`NOT_ELIGIBLE`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_DISAPPROVED, UNKNOWN`",
+          "Campaign *AS | RSA | Consistency Push | Ledgewood* (`23841840446`): primary=`NOT_ELIGIBLE`, serving=`SERVING` \u2014 reasons: `HAS_ADS_DISAPPROVED, UNKNOWN`"
+        ],
+        "ad_groups": [],
+        "ads": [
+          "*DISAPPROVED* Ad `808678832072` in _AS | RSA | Consistency Push | Ledgewood / Ad group 1_ \u2014 policy topics: `DESTINATION_NOT_WORKING`"
+        ]
+      }
+    },
+    {
+      "cid": "6249854329",
+      "name": "Station Athletics | Roseland",
+      "in_roster": false,
+      "status": "SUSPENDED",
+      "issues": {
+        "account": [
+          "Account status is `SUSPENDED`"
+        ],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [],
+        "ads": []
+      }
+    },
+    {
+      "cid": "1141183758",
+      "name": "Sullenberger Roskamp PLLC",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 192.43,
+      "prior_cost": 630.4,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [],
+        "ad_groups": [],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `805632251504` in _Construction Litigation / Smart Campaign Managed AdGroup_ \u2014 policy topics: `NON_FAMILY_SAFE`"
+        ]
+      }
+    },
+    {
+      "cid": "6434995437",
+      "name": "United Tribes",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 31.78,
+      "prior_cost": 132.1,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *Website traffic-Performance Max-1* (`22205109113`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`",
+          "Campaign *GR | US |  App | Android | Installs* (`23761416434`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `BUDGET_CONSTRAINED, HAS_ADS_LIMITED_BY_POLICY`",
+          "Campaign *UT | Search | Web | Weekend events (Nov 12-22)* (`24466291117`): primary=`ENDED`, serving=`ENDED` \u2014 reasons: `CAMPAIGN_ENDED`"
+        ],
+        "ad_groups": [
+          "Ad Group *Global* in _GR | US |  App | Android | Installs_: `LIMITED` (`HAS_ADS_LIMITED_BY_POLICY`)"
+        ],
+        "ads": [
+          "*APPROVED_LIMITED* Ad `805709455160` in _GR | US |  App | Android | Installs / Global_ \u2014 policy topics: `TICKET_RESALE, EVENT_TICKET_RESALE_AD_REQUIREMENTS`"
+        ]
+      }
+    },
+    {
+      "cid": "1350064645",
+      "name": "XBody Health & Wellness",
+      "in_roster": false,
+      "status": "ENABLED",
+      "recent_cost": 511.25,
+      "prior_cost": 1351.24,
+      "issues": {
+        "account": [],
+        "delivery": [],
+        "campaigns": [
+          "Campaign *AS | Xbody 360 | PMax* (`24207347652`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`",
+          "Campaign *AS | Gut Health | PMax* (`24213076511`): primary=`LIMITED`, serving=`SERVING` \u2014 reasons: `HAS_ASSET_GROUPS_LIMITED_BY_POLICY`"
+        ],
+        "ad_groups": [],
+        "ads": []
+      }
+    }
+  ],
+  "meta": []
+}
