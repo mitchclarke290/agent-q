@@ -1,3 +1,0 @@
-[agent-q/sessions/agent-q/cdea11ba-e8a1-4d20-8f9a-2613f65a9347#L12] User: [OpenClaw exec completion] Disable automatic completion turns with tools.exec.notifyOnExit=false; check per-agent overrides. Background exec and process poll remain available.
-[agent-q/sessions/agent-q/cdea11ba-e8a1-4d20-8f9a-2613f65a9347#L16] User: [OpenClaw exec completion] Disable automatic completion turns with tools.exec.notifyOnExit=false; check per-agent overrides. Background exec and process poll remain available.
-[agent-q/sessions/agent-q/cdea11ba-e8a1-4d20-8f9a-2613f65a9347#L18] User: [OpenClaw exec completion] Disable automatic completion turns with tools.exec.notifyOnExit=false; check per-agent overrides. Background exec and process poll remain available.
